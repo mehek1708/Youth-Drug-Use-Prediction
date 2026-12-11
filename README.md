@@ -1,6 +1,5 @@
-# STML2 Project Homework 1
 
-# Youth Drug Use Prediction Using Decision Trees (NSDUH 2023)
+# *Youth Drug Use Prediction Using Decision Trees (NSDUH 2023)*
 This project investigates patterns of substance use among youth under the age of 18 using the 2023 National Survey on Drug Use and Health (NSDUH) dataset. The objective is to build interpretable machine learning models that can help identify key behavioral, emotional, and demographic factors associated with the use of alcohol, marijuana, and cigarettes.
 
 ## Objectives
